@@ -24,12 +24,20 @@ This output shows the Topic-Words matrix for the 5 topics created and the 5 word
 
 It means the top 5 keywords that contribute to the first review are: ‘great’, ‘tablet’, ‘love’, ‘kindl’, ‘purchas’. The weight of ‘great’ on review is 0.032. The weights reflect how important a keyword is to that topic. By that, we can easily say the user satisfied with the quality of the product.
 
+**The method used to fit the LDA model is a randomized algorithm, which means that it involves steps that are random. Because of these random steps, the algorithm will be expected to yield slightly different output for different runs on the same data.**
+
 Once done with the LDA representation, we are calculating the coherence. It varies based on the input values of the hyperparameters.
 
 _**Coherence**_ -> A set of statements or facts is said to be coherent, if they support each other. Thus, a coherent fact set can be interpreted in a context that covers all or most of the facts.
 
 ![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Coherence.png)
 
+I have observed the below things while modifying the hyperparameters. 
+-> If the Chunksize is growing, the coherence value is reducing (Most of the cases).
+-> If the Decay value increases, the coherence value is decreasing (Most of the cases).
 
-Diagram -> 
-Each bubble on the left-hand side plot represents a topic. The larger the bubble, the more prevalent is that topic. A good topic model will have fairly big, non-overlapping bubbles scattered throughout the chart instead of being clustered in one quadrant. A model with too many topics will typically have many overlaps, small-sized bubbles clustered in one region of the chart
+_**pyLDAvis visualization**_ -> pyLDAvis is designed to help users interpret the topics in a topic model that has been fit to a corpus of text data. The package extracts information from a fitted LDA topic model to inform an interactive web-based visualization.
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/5.png)
+
+Each bubble on the left-hand side plot represents a topic. The larger the bubble, the more prevalent is that topic. A good topic model will have fairly big, non-overlapping bubbles scattered throughout the chart instead of being clustered in one quadrant. A model with too many topics will typically have many overlaps, small-sized bubbles clustered in one region of the chart.
