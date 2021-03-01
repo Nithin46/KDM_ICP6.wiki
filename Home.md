@@ -4,7 +4,7 @@ _**Latent Dirichlet allocation**_ (LDA) is the most common and popular technique
 
 _**Hyperparameters**_ -> The default parameter for the LdaModel is chunksize=2000, passes=1, update_every=1. In this assignment, I have considered the below parameters to create LDA.
 1. **Chunksize** - Number of documents to load into memory at a time and process it.
-2. **Decay** - A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten when each new document is examined. 
+2. **Decay** - It is a parameter that controls the learning rate. The value should be set between (0.5, 1.0] to guarantee asymptotic convergence.
 3. **Iterations** - Maximum number of iterations through the corpus when inferring the topic distribution of a corpus.
 
 In general, a chunksize of 100k and update_every set to 1 is equivalent to a chunksize of 50k and update_every set to 2. The primary difference is that we will save some memory using the smaller chunksize, but we will be doing multiple loading/processing steps prior to moving onto the maximization step. Passes are not related to chunksize or update_every. Passes are the number of times we want to go through the entire corpus. Below are a few examples of different combinations of the 3 parameters and the number of online training updates which will occur while training LDA.
