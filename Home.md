@@ -1,5 +1,8 @@
-Topic modeling is a technique for taking some unstructured text and automatically extracting its common themes, it is a great way to get a bird's eye view on a large text collection.
+_**Topic modeling**_ -> is a machine learning technique that automatically analyzes text data to determine cluster words for a set of documents. This is known as ‘unsupervised’ machine learning because it doesn’t require a predefined list of tags or training data that’s been previously classified by humans. Topic models provide a simple way to analyze large volumes of unlabeled text. A "topic" consists of a cluster of words that frequently occur together. 
 
+_**Latent Dirichlet allocation**_ (LDA) is the most common and popular technique currently in use for topic modeling.
+
+_**Coherence**_ -> A set of statements or facts is said to be coherent, if they support each other. Thus, a coherent fact set can be interpreted in a context that covers all or most of the facts.
 
 LDA Representation -> (0, '0.032*"great" + 0.018*"tablet" + 0.017*"love" + 0.012*"kindl" + 0.012*"purchas"')
 
