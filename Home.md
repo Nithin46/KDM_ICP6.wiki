@@ -41,8 +41,10 @@ _**Coherence**_ -> A set of statements or facts is said to be coherent, if they 
 ![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Coherence.png)
 
 I have observed the below things while modifying the hyperparameters. 
--> If the Chunksize is growing, the coherence value is reducing (Most of the cases).
--> If the Decay value increases, the coherence value is decreasing (Most of the cases).
+1. If the Chunksize is growing, the coherence value is reducing (Most of the cases).
+2. If the Decay value increases, the coherence value is decreasing (Most of the cases).
+
+
 
 _**pyLDAvis visualization**_ -> pyLDAvis is designed to help users interpret the topics in a topic model that has been fit to a corpus of text data. The package extracts information from a fitted LDA topic model to inform an interactive web-based visualization.
 
