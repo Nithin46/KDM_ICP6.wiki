@@ -7,7 +7,6 @@ _**Hyperparameters**_ -> The default parameter for the LdaModel is chunksize=200
 2. **Decay** - A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten when each new document is examined. 
 3. **Iterations** - Maximum number of iterations through the corpus when inferring the topic distribution of a corpus.
 
-
 In general, a chunksize of 100k and update_every set to 1 is equivalent to a chunksize of 50k and update_every set to 2. The primary difference is that we will save some memory using the smaller chunksize, but we will be doing multiple loading/processing steps prior to moving onto the maximization step. Passes are not related to chunksize or update_every. Passes are the number of times we want to go through the entire corpus. Below are a few examples of different combinations of the 3 parameters and the number of online training updates which will occur while training LDA.
 
 * chunksize = 100k, update_every=1, corpus = 1M docs, passes =1 : 10 updates total
@@ -36,13 +35,15 @@ _**The method used to fit the LDA model is a randomized algorithm, which means t
 
 Once done with the LDA representation, we are calculating the coherence. It varies based on the input values of the hyperparameters.
 
-_**Coherence**_ -> A set of statements or facts is said to be coherent, if they support each other. Thus, a coherent fact set can be interpreted in a context that covers all or most of the facts.
+_**Coherence**_ -> A set of statements or facts is said to be coherent, if they support each other. Thus, a coherent fact set can be interpreted in a context that covers all or most of the facts. 
 
 ![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Coherence.png)
 
 I have observed the below things while modifying the hyperparameters. 
 1. If the Chunksize is growing, the coherence value is reducing (Most of the cases).
 2. If the Decay value increases, the coherence value is decreasing (Most of the cases).
+
+_**The Coherence score is more, the generated LDA model is a much better one.**_
 
 _**pyLDAvis visualization**_ -> pyLDAvis is designed to help users interpret the topics in a topic model that has been fit to a corpus of text data. The package extracts information from a fitted LDA topic model to inform an interactive web-based visualization.
 
