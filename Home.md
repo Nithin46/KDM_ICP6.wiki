@@ -41,3 +41,23 @@ _**pyLDAvis visualization**_ -> pyLDAvis is designed to help users interpret the
 ![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/5.png)
 
 Each bubble on the left-hand side plot represents a topic. The larger the bubble, the more prevalent is that topic. A good topic model will have fairly big, non-overlapping bubbles scattered throughout the chart instead of being clustered in one quadrant. A model with too many topics will typically have many overlaps, small-sized bubbles clustered in one region of the chart.
+
+pyLDAvis for all the observations:
+
+Case 1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
+
+Case1: Chunksize =            , Iterations =     , Decay = 
