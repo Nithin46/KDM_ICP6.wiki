@@ -43,7 +43,9 @@ I have observed the below things while modifying the hyperparameters.
 1. If the Chunksize is growing, the coherence value is reducing (Most of the cases).
 2. If the Decay value increases, the coherence value is decreasing (Most of the cases).
 
-_**The Coherence score is more, the generated LDA model is a much better one.**_
+_**The Coherence score is more, the generated LDA model is a much better one.**_ 
+
+In these three parameters, we can't say which one is best because all depend on each other. If we change chunksize and iterations, then there won't be much difference in the coherence (almost similler).
 
 _**pyLDAvis visualization**_ -> pyLDAvis is designed to help users interpret the topics in a topic model that has been fit to a corpus of text data. The package extracts information from a fitted LDA topic model to inform an interactive web-based visualization.
 
