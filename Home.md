@@ -18,6 +18,8 @@ In general, a chunksize of 100k and update_every set to 1 is equivalent to a chu
 * chunksize = 100k, update_every=1, corpus = 1M docs, passes =2 : 20 updates total
 * chunksize = 100k, update_every=1, corpus = 1M docs, passes =4 : 40 updates total
 
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/LDA.png)
+
 The output of the LDA
 
 Now printing the topics and their composition
