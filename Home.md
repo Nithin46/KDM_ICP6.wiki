@@ -7,6 +7,14 @@ _**Hyperparameters**_ -> The default parameter for the LdaModel is chunksize=200
 2. **Decay** - A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten when each new document is examined. 
 3. **Iterations** - Maximum number of iterations through the corpus when inferring the topic distribution of a corpus.
 
+
+In general, a chunksize of 100k and update_every set to 1 is equivalent to a chunksize of 50k and update_every set to 2. The primary difference is that we will save some memory using the smaller chunksize, but we will be doing multiple loading/processing steps prior to moving onto the maximization step. Passes are not related to chunksize or update_every. Passes are the number of times we want to go through the entire corpus. Below are a few examples of different combinations of the 3 parameters and the number of online training updates which will occur while training LDA.
+
+* chunksize = 100k, update_every=1, corpus = 1M docs, passes =1 : 10 updates total
+* chunksize = 50k, update_every=2, corpus = 1M docs, passes =1 : 10 updates total
+* chunksize = 100k, update_every=1, corpus = 1M docs, passes =2 : 20 updates total
+* chunksize = 100k, update_every=1, corpus = 1M docs, passes =4 : 40 updates total
+
 The output of the LDA
 
 Now printing the topics and their composition
