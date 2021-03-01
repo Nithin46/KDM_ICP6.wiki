@@ -44,20 +44,42 @@ Each bubble on the left-hand side plot represents a topic. The larger the bubble
 
 pyLDAvis for all the observations:
 
-Case 1: Chunksize =            , Iterations =     , Decay = 
+Case1: Chunksize = 3000, Iterations = 3, Decay = 0.5
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/1.png)
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+Case2: Chunksize = 10000, Iterations = 4, Decay = 0.6
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/2.png)
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+Case3: Chunksize = 20000, Iterations = 2, Decay = 0.9
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/3.png)
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+Case4: Chunksize = 25000, Iterations = 1, Decay = 0.8
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/4.png)
 
-Case1: Chunksize =            , Iterations =     , Decay = 
+Case5: Chunksize =  30000, Iterations = 2, Decay = 0.5
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/5.png)
+
+Case6: Chunksize = 40000, Iterations = 3, Decay = 0.6
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/6.png)
+
+Case7: Chunksize = 50000, Iterations = 1, Decay = 0.7
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/7.png)
+
+Case8: Chunksize = 60000, Iterations = 3, Decay = 0.8
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/8.png)
+
+Case9: Chunksize = 90000, Iterations = 4, Decay = 0.9
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/9.png)
+
+Case10: Chunksize = 80000, Iterations = 2, Decay = 0.5
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/10.png)
