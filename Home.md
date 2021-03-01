@@ -7,10 +7,29 @@ _**Hyperparameters**_ -> The default parameter for the LdaModel is chunksize=200
 2. **Decay** - A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten when each new document is examined. 
 3. **Iterations** - Maximum number of iterations through the corpus when inferring the topic distribution of a corpus.
 
-The output of the LDA looks like: (0, '0.032*"great" + 0.018*"tablet" + 0.017*"love" + 0.012*"kindl" + 0.012*"purchas"')
-It means the top 5 keywords that contribute to this topic are: ‘great’, ‘tablet’, ‘love’.. and so on. and the weight of ‘great’ on review 2 is 0.032. The weights reflect how important a keyword is to that topic. By that, we can easily say the user satisfied with the quality of the product.
+The output of the LDA
+
+Now printing the topics and their composition
+This output shows the Topic-Words matrix for the 5 topics created and the 5 words within each topic
+
+(0, '0.030*"great" + 0.019*"love" + 0.016*"tablet" + 0.014*"read" + 0.012*"amazon"')
+
+(1, '0.028*"love" + 0.027*"tablet" + 0.017*"great" + 0.014*"one" + 0.013*"amazon"')
+
+(2, '0.033*"tablet" + 0.019*"kindl" + 0.019*"love" + 0.018*"great" + 0.012*"bought"')
+
+(3, '0.021*"love" + 0.019*"tablet" + 0.014*"great" + 0.014*"work" + 0.013*"kindl"')
+
+(4, '0.029*"great" + 0.020*"tablet" + 0.019*"love" + 0.015*"kindl" + 0.013*"one"')
+
+It means the top 5 keywords that contribute to the first review are: ‘great’, ‘tablet’, ‘love’, ‘kindl’, ‘purchas’. The weight of ‘great’ on review is 0.032. The weights reflect how important a keyword is to that topic. By that, we can easily say the user satisfied with the quality of the product.
+
+Once done with the LDA representation, we are calculating the coherence. It varies based on the input values of the hyperparameters.
 
 _**Coherence**_ -> A set of statements or facts is said to be coherent, if they support each other. Thus, a coherent fact set can be interpreted in a context that covers all or most of the facts.
+
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Coherence.png)
+
 
 Diagram -> 
 Each bubble on the left-hand side plot represents a topic. The larger the bubble, the more prevalent is that topic. A good topic model will have fairly big, non-overlapping bubbles scattered throughout the chart instead of being clustered in one quadrant. A model with too many topics will typically have many overlaps, small-sized bubbles clustered in one region of the chart
