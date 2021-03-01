@@ -4,7 +4,11 @@ _**Latent Dirichlet allocation**_ (LDA) is the most common and popular technique
 
 To perform LDA, first will clean the text (Remove the punctuations, Convert to Lower case, Removing Stop words), Stemming, Tokenization then creating Document matrix. 
 
-Once we done with that, we will create a LDA model using those and some LDA hyperparametrs. 
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/3.png)
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/4.png)
+![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/5.png)
+
+Once we are done with that, we will create an LDA model using those and some LDA hyperparameters. 
 
 _**Hyperparameters**_ -> The default parameter for the LdaModel is chunksize=2000, passes=1, update_every=1. In this assignment, I have considered the below parameters to create LDA.
 1. **Chunksize** - Number of documents to load into memory at a time and process it.
