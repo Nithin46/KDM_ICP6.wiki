@@ -32,7 +32,7 @@ This output shows the Topic-Words matrix for the 5 topics created and the 5 word
 
 It means the top 5 keywords that contribute to the first review are: ‘great’, ‘tablet’, ‘love’, ‘kindl’, ‘purchas’. The weight of ‘great’ on review is 0.032. The weights reflect how important a keyword is to that topic. By that, we can easily say the user satisfied with the quality of the product.
 
-**The method used to fit the LDA model is a randomized algorithm, which means that it involves steps that are random. Because of these random steps, the algorithm will be expected to yield slightly different output for different runs on the same data.**
+_**The method used to fit the LDA model is a randomized algorithm, which means that it involves steps that are random. Because of these random steps, the algorithm will be expected to yield slightly different output for different runs on the same data.**_
 
 Once done with the LDA representation, we are calculating the coherence. It varies based on the input values of the hyperparameters.
 
@@ -43,8 +43,6 @@ _**Coherence**_ -> A set of statements or facts is said to be coherent, if they 
 I have observed the below things while modifying the hyperparameters. 
 1. If the Chunksize is growing, the coherence value is reducing (Most of the cases).
 2. If the Decay value increases, the coherence value is decreasing (Most of the cases).
-
-
 
 _**pyLDAvis visualization**_ -> pyLDAvis is designed to help users interpret the topics in a topic model that has been fit to a corpus of text data. The package extracts information from a fitted LDA topic model to inform an interactive web-based visualization.
 
