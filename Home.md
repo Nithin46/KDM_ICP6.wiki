@@ -2,6 +2,10 @@ _**Topic modeling**_ -> It is a machine learning technique that automatically an
 
 _**Latent Dirichlet allocation**_ (LDA) is the most common and popular technique currently in use for topic modeling.
 
+To perform LDA, first will clean the text (Remove the punctuations, Convert to Lower case, Removing Stop words), Stemming, Tokenization then creating Document matrix. 
+
+Once we done with that, we will create a LDA model using those and some LDA hyperparametrs. 
+
 _**Hyperparameters**_ -> The default parameter for the LdaModel is chunksize=2000, passes=1, update_every=1. In this assignment, I have considered the below parameters to create LDA.
 1. **Chunksize** - Number of documents to load into memory at a time and process it.
 2. **Decay** - It is a parameter that controls the learning rate. The value should be set between (0.5, 1.0] to guarantee asymptotic convergence.
