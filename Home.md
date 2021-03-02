@@ -104,3 +104,9 @@ Each bubble on the left-hand side plot represents a topic. The larger the bubble
 **Case10: Chunksize = 80000, Iterations = 2, Decay = 0.5**
 
 ![](https://github.com/Nithin46/KDM_ICP6/blob/main/Documents/Visualization/10.png)
+
+[**Google Colaboration**](https://colab.research.google.com/drive/1xh8fohDkW-h_ev9rOd26dJk9sRjviJnO#scrollTo=dt8-yalchkPh)
+
+[**Github**](https://github.com/Nithin46/KDM_ICP6)
+
+[**Youtube Video**](https://youtu.be/QCf5ESbyKhU)
